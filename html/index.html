@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Balonmano Extremadura</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <img src="/imagenes/portada.jpeg" class="bg-image">
+  <div class="overlay"></div>
+
+  <header class="header">
+    <h1 class="logo">BALONMANO EXTREMADURA</h1>
+
+    <nav class="top-nav">
+      <a href="login.html" class="nav-btn">Iniciar sesión</a>
+      <a href="register.html" class="nav-btn">Registrarse</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+
+    <section class="options-container">
+
+      <div class="options-box">
+
+        <!-- MODALIDAD -->
+        <div class="option-card" onclick="toggleOption('modalidad')">
+          <h3 id="modalidadTitulo">Seleccione su modalidad</h3>
+        </div>
+        <div id="modalidad" class="option-content big-content">
+          <p onclick="seleccionar('modalidadTitulo','Balonmano Pista','modalidad')">Balonmano Pista</p>
+          <p onclick="seleccionar('modalidadTitulo','Balonmano Playa','modalidad')">Balonmano Playa</p>
+        </div>
+
+        <!-- CATEGORÍA -->
+        <div class="option-card" onclick="toggleOption('categorias')">
+          <h3 id="categoriaTitulo">Seleccione su categoría</h3>
+        </div>
+        <div id="categorias" class="option-content big-content">
+          <p onclick="seleccionar('categoriaTitulo','Senior Masculino','categorias')">Senior Masculino</p>
+          <p onclick="seleccionar('categoriaTitulo','Senior Femenino','categorias')">Senior Femenino</p>
+          <p onclick="seleccionar('categoriaTitulo','Juvenil Masculino','categorias')">Juvenil Masculino</p>
+          <p onclick="seleccionar('categoriaTitulo','Juvenil Femenino','categorias')">Juvenil Femenino</p>
+          <p onclick="seleccionar('categoriaTitulo','Cadete Masculino','categorias')">Cadete Masculino</p>
+          <p onclick="seleccionar('categoriaTitulo','Cadete Femenino','categorias')">Cadete Femenino</p>
+          <p onclick="seleccionar('categoriaTitulo','Infantil Masculino','categorias')">Infantil Masculino</p>
+          <p onclick="seleccionar('categoriaTitulo','Infantil Femenino','categorias')">Infantil Femenino</p>
+        </div>
+
+        <!-- COMPETICIÓN -->
+        <div class="option-card" onclick="toggleOption('competicion')">
+          <h3 id="competicionTitulo">Seleccione competición</h3>
+        </div>
+        <div id="competicion" class="option-content big-content">
+          <p onclick="seleccionar('competicionTitulo','Liga Regular','competicion')">Liga Regular</p>
+          <p onclick="seleccionar('competicionTitulo','Copa de Extremadura','competicion')">Copa de Extremadura</p>
+        </div>
+
+        <!-- Mostrar resultados -->
+        <button class="btn continue-btn" onclick="mostrarResultados()">Mostrar resultados</button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2024 Balonmano Extremadura — Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+
+</body>
+</html>
